@@ -1,5 +1,6 @@
 CC      = gcc
 CFLAGS  = -Wall -Wextra -Werror -std=c11 -g
+modifier
 
 SRC     = src/main.c src/grid.c src/rules.c src/display.c
 NAME    = gameoflife
